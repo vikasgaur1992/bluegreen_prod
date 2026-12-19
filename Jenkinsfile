@@ -40,6 +40,7 @@ pipeline {
     }
 
     environment {
+        PATH = "/opt/homebrew/bin:/usr/local/bin:${env.PATH}"
         AWS_REGION         = 'us-east-1'            // <-- EDIT
         AWS_DEFAULT_REGION = "${AWS_REGION}"
         PROJECT            = 'webapp'               // <-- EDIT
