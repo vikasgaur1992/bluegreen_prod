@@ -19,7 +19,6 @@ pipeline {
 
     options {
         timestamps()
-        ansiColor('xterm')
         disableConcurrentBuilds()          // one run at a time: protects TF state + traffic shifting
         timeout(time: 4, unit: 'HOURS')
     }
